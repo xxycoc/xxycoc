@@ -9,8 +9,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=F5B21B&center=true&vCenter=true&width=600&lines=Fintech+%2B+AI+student+%40+SIT+Singapore;I+find+the+problem+worth+solving;Idea+%E2%86%92+architecture+%E2%86%92+pitch;6+hackathons+and+counting;Now+playing%3A+SingHacks+2026+finals" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=B7791F&center=true&vCenter=true&width=600&lines=Fintech+%2B+AI+student+%40+SIT+Singapore;I+find+the+problem+worth+solving;Idea+%E2%86%92+architecture+%E2%86%92+pitch;6+hackathons+and+counting;Now+playing%3A+SingHacks+2026+finals" alt="Fintech + AI student at SIT Singapore. I find the problem worth solving, then take it from idea to architecture to pitch." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=F5B21B&center=true&vCenter=true&width=600&lines=Fintech+%2B+AI+student+%40+SIT+Singapore;I+find+the+problem+worth+solving;Idea+%E2%86%92+architecture+%E2%86%92+pitch;8+hackathons+and+counting;1st+runner-up+%40+SingHacks+2026" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=B7791F&center=true&vCenter=true&width=600&lines=Fintech+%2B+AI+student+%40+SIT+Singapore;I+find+the+problem+worth+solving;Idea+%E2%86%92+architecture+%E2%86%92+pitch;8+hackathons+and+counting;1st+runner-up+%40+SingHacks+2026" alt="Fintech + AI student at SIT Singapore. I find the problem worth solving, then take it from idea to architecture to pitch." />
 </picture>
 </p>
 
@@ -24,12 +24,25 @@ siangwoo@sit:~$ cat role.txt
 > pitching       tell the story so judges get it in 3 minutes
 
 siangwoo@sit:~$ cat now.txt
-> SingHacks 2026 finals
+> SingHacks 2026: 1st runner-up
+> next: an offline iPad app for the Asia Student App Challenge
 ```
 
 ## 🎮 Quest log
 
 <details open>
+<summary><b>🥈 TESSERA</b> · finds the client conversation a portfolio report misses · <i>1st Runner-Up</i></summary>
+<br/>
+
+Helps private-bank Relationship Managers prepare for client reviews: who to look at first, what doesn't add up between what a client said and what they hold, and what to say. **Code calculates. AI reads. The RM decides.** Built with team SAPTrio for the Julius Bär track; I pitched the finals at the Singapore FinTech Festival.
+
+<img src="https://raw.githubusercontent.com/alicia112233/SingHacks2026/main/docs/readme/banner.png" width="640" alt="TESSERA: finding the client conversation a portfolio report misses" />
+
+[Live app](https://singhacks-jb-wealth-intelligence.vercel.app) · [Demo video](https://youtu.be/go4-mfhRsj4) · [Repo](https://github.com/alicia112233/SingHacks2026) · *SingHacks 2026, Julius Bär track*
+
+</details>
+
+<details>
 <summary><b>🥇 Uno Dos Tres</b> · an UNO table that reacts to real cards · <i>People's Choice Award</i></summary>
 <br/>
 
@@ -50,6 +63,30 @@ Walk around a 3D hawker hall, meet the hawkers and practise ordering in local li
 <img src="https://raw.githubusercontent.com/ethancheang/AWSBuildBeyond/main/docs/hawker-centre.png" width="640" alt="Kopi That! 3D hawker centre" />
 
 [Play it](https://main.d225gi8pmcmeb4.amplifyapp.com/) · [Repo](https://github.com/ethancheang/AWSBuildBeyond) · *AWS Student AI Demo Challenge 2026*
+
+</details>
+
+<details>
+<summary><b>✅ Clean Sheet</b> · a goalkeeper for a one-person company's AI staff</summary>
+<br/>
+
+A 3D office where AI agents in QwenWork do the work of a one-person company. Every email, quote, payment and upload they attempt passes the Keeper: plain code, not a model, so no agent can talk its way past it. It blocks the risky ones and explains why in one sentence. **Agents act. Code decides. The owner approves.**
+
+<img src="https://raw.githubusercontent.com/xxycoc/clean-sheet/main/docs/readme/save.png" width="640" alt="The Keeper blocks an upload of client data at the goal, with the reason on a card" />
+
+[Live floor](https://xxycoc.github.io/clean-sheet/floor/) · [Repo](https://github.com/xxycoc/clean-sheet) · *QwenWork x Hashmeta OPC Hackathon 2026, Track 2*
+
+</details>
+
+<details>
+<summary><b>✅ MooWoo Desk</b> · AI research agents, code-enforced risk limits, paper trading</summary>
+<br/>
+
+Qoder Cloud Agents hunt for unusual US stock moves, and fixed risk rules decide which orders reach a Moomoo paper account. Every decision is logged in public. Finished the 17-27 Nov trading window at **+1.9%** while SPY fell 1.4%.
+
+<img src="https://raw.githubusercontent.com/xxycoc/MooWoo-Desk/main/docs/images/trading-floor.png" width="640" alt="MooWoo Desk trading floor" />
+
+[Live dashboard](https://moowoo-desk-p36f61ggjia.qoder.website) · [Results deck](https://moowoo-results-p36f61ggjia.qoder.website/) · [Repo](https://github.com/xxycoc/MooWoo-Desk) · *Moomoo x Qoder AI Trading Agent Challenge*
 
 </details>
 
@@ -101,19 +138,14 @@ A multiplayer Godot game. Everyone else climbs. One player **is** the mountain, 
 
 </details>
 
-<details>
-<summary><b>⏳ SingHacks 2026</b> · finals in progress</summary>
-<br/>
-
-Pitching in the finals on 18 Nov. More after the results.
-
-</details>
-
 ## 🏆 Hackathons
 
 <img src="https://img.shields.io/badge/Common_Ground_Makeathon-People's_Choice-eab308?style=for-the-badge&labelColor=0d1117" alt="Common Ground Makeathon: People's Choice Award" />
+<img src="https://img.shields.io/badge/SingHacks_2026-1st_Runner--Up-e11d48?style=for-the-badge&labelColor=0d1117" alt="SingHacks 2026: 1st Runner-Up" />
 <img src="https://img.shields.io/badge/AWS_Student_AI_Demo_Challenge-Top_6-ff9900?style=for-the-badge&labelColor=0d1117" alt="AWS Student AI Demo Challenge 2026: Top 6" />
-<img src="https://img.shields.io/badge/SingHacks_2026-Finalist-e11d48?style=for-the-badge&labelColor=0d1117" alt="SingHacks 2026 Finalist" />
+<br/>
+<img src="https://img.shields.io/badge/QwenWork_x_Hashmeta-OPC_Hackathon-db2777?style=for-the-badge&labelColor=0d1117" alt="QwenWork x Hashmeta OPC Hackathon 2026" />
+<img src="https://img.shields.io/badge/Moomoo_x_Qoder-AI_Trading_Agents-f97316?style=for-the-badge&labelColor=0d1117" alt="Moomoo x Qoder AI Trading Agent Challenge" />
 <br/>
 <img src="https://img.shields.io/badge/65Labs_x_Reap-Agentic_Buildathon-a855f7?style=for-the-badge&labelColor=0d1117" alt="65Labs x Reap Agentic Buildathon 2026" />
 <img src="https://img.shields.io/badge/WeMakeDevs-Flip_the_Switch-2563eb?style=for-the-badge&labelColor=0d1117" alt="WeMakeDevs Flip the Switch" />
