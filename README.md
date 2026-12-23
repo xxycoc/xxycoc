@@ -22,10 +22,6 @@ siangwoo@sit:~$ cat role.txt
 > ideation       talk to users, find the problem worth solving
 > architecture   shape the system: agents, data, flows, guardrails
 > pitching       tell the story so judges get it in 3 minutes
-
-siangwoo@sit:~$ cat now.txt
-> NTUC Starter Award 2027
-> building an offline iPad app for the Asia Student App Challenge
 ```
 
 ## 🎮 Quest log
